@@ -1,0 +1,21 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Python files
+*.py text eol=lf
+
+# Documentation
+*.md text eol=lf
+
+# Data files
+*.csv text eol=lf
+
+# Model files (binary)
+*.h5 binary
+*.hdf5 binary
+*.pkl binary
+
+# Images (binary)
+*.png binary
+*.jpg binary
+*.jpeg binary
